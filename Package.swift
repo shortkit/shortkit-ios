@@ -1,7 +1,7 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-let version = "0.3.25"
+let version = "0.3.26"
 let baseURL = "https://github.com/shortkit/shortkit-ios/releases/download/\(version)"
 
 let package = Package(
@@ -14,7 +14,7 @@ let package = Package(
         .binaryTarget(
             name: "ShortKitSDK",
             url: "\(baseURL)/ShortKitSDK.xcframework.zip",
-            checksum: "a02896bb2285d78bdc24d91bcd850e0b981f05d621357e3ce3e26b1053732c06"
+            checksum: "1ce93e14b7a8a942e6fba4cbe2ec15a57ded1f650d1612c3552666194f44fa97"
         ),
     ]
 )
